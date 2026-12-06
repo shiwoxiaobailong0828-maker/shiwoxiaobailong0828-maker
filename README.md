@@ -1,7 +1,7 @@
 # 🐉 嗨，我是小白龙 (shiwoxiaobailong)
 
 > 🌐 **个人作品画册主站**：[**https://shiwoxiaobailong.me/**](https://shiwoxiaobailong.me/)  
-> 一条爱折腾的小白龙。这里按主题分类整理了我开发的 **3D 微缩场景、小智 AI 智能体家族、杂志风网站模板、秋招求职工具与旅行攻略**。
+> 一条爱折腾的小白龙。这里按主题分类整理了我开发的 **3D 微缩场景、杂志风网站模板、秋招求职工具与旅行攻略**。
 
 ---
 
@@ -24,19 +24,7 @@
 
 ---
 
-### 3. 🤖 小智 AI 智能体家族（AI Agents Family）
-
-| 仓库名称 | 分类 | 内容简介 | 在线体验 |
-| :--- | :---: | :--- | :---: |
-| [**shuibao-xiaozhi**](https://github.com/shiwoxiaobailong0828-maker/shuibao-xiaozhi) | `AI智能体` | **水保小智** · 土壤侵蚀风险诊断（17 项指标评分）与水土保持治理方案生成助手 | [🚀 在线打开](https://shiwoxiaobailong.me/works/shuibao/) |
-| [**xinglv-xiaozhi**](https://github.com/shiwoxiaobailong0828-maker/xinglv-xiaozhi) | `AI智能体` | **行旅小智** · 智能旅行路线规划、每日行程编排与预算参谋助手 | [🚀 在线打开](https://shiwoxiaobailong.me/works/xinglv/) |
-| [**tansuo-xiaozhi**](https://github.com/shiwoxiaobailong0828-maker/tansuo-xiaozhi) | `AI智能体` | **碳索小智** · 日常生活衣食住行碳足迹核算与双碳科普助手 | [🚀 在线打开](https://shiwoxiaobailong.me/works/tansuo/) |
-| [**tiheng-xiaozhi**](https://github.com/shiwoxiaobailong0828-maker/tiheng-xiaozhi) | `AI智能体` | **体衡小智** · 体测项目解读、循序渐进锻炼建议与健康追踪助手 | [🚀 在线打开](https://shiwoxiaobailong.me/works/tiheng/) |
-| [**xingye-xiaozhi**](https://github.com/shiwoxiaobailong0828-maker/xingye-xiaozhi) | `AI智能体` | **星野小智** · 当晚可见星体推荐、观星时间地点建议与星座故事向导 | [🚀 在线打开](https://shiwoxiaobailong.me/works/xingye/) |
-
----
-
-### 4. 💼 实用工具与旅行攻略（Productivity & Guides）
+### 3. 💼 实用工具与旅行攻略（Productivity & Guides）
 
 | 仓库名称 | 分类 | 内容简介 | 在线体验 |
 | :--- | :---: | :--- | :---: |
