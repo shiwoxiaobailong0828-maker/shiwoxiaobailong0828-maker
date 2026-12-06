@@ -24,6 +24,7 @@
 | [**sakura-isle**](https://github.com/shiwoxiaobailong0828-maker/sakura-isle) | `3D微缩世界` | **樱花岛** · 单文件 three.js 3D 微缩景观 | [🎮 直接把玩](https://shiwoxiaobailong.me/works/sakura-isle/) |
 | [**glass-diorama**](https://github.com/shiwoxiaobailong0828-maker/glass-diorama) | `3D微缩世界` | **玻璃微景观** · 封在方盒里的浮空雪山微缩世界（WebGL / three.js） | [🎮 直接把玩](https://shiwoxiaobailong.me/works/glass-diorama/) |
 | [**rainy-night-konbini-diorama**](https://github.com/shiwoxiaobailong0828-maker/rainy-night-konbini-diorama) | `3D微缩世界` | 雨夜便利店街角 · 三渲二微缩三维场景（从下往上零穿模搭建、WebAudio 程序化音效、4 档动态天气与 25 秒自动运镜宣传片） | [🎮 直接把玩](https://shiwoxiaobailong.me/works/konbini/) |
+| [**丰都鬼城 · 幽都夜游**](https://github.com/shiwoxiaobailong0828-maker/shiwoxiaobailong0828-maker.github.io/tree/main/works/fengdu-ghost-city) | `3D视错觉` | **丰都鬼城** · 幽都夜游 3D 视错觉循环（80 秒 1080P60 完整循环片） | [🎮 直接把玩](https://shiwoxiaobailong.me/works/fengdu-ghost-city/) |
 
 ---
 
